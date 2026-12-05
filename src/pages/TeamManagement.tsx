@@ -3455,6 +3455,7 @@ const TeamManagement: React.FC = () => {
                             multiline
                             rows={4}
                             label="Material Description"
+                            name="materialDescription"
                             value={editRackData.materialDescription}
                             onChange={handleEditRackChange}
                             error={!!editRackErrors.materialDescription}
